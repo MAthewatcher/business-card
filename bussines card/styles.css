@@ -1,0 +1,93 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;      /* make sure width = height */
+    border-radius: 50%; /* this makes it a circle */
+    object-fit: cover;  /* crop nicely inside the circle */
+
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #e9ecef;
+    color: #2b2839;
+    border-bottom: 6px solid #343a40;
+    box-shadow: 0 8px 20px #343a40;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.45);
+}
+
+
+.card:hover {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    transform: translateY(-4px);
+}
+
+.btn{
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: #495057;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+.btn:hover {
+    background: #1e293b;
+    transform: translateY(-2px);
+    animation: btn-pulse 0.4s ease-out;
+}
+
+/* keyframes define the animation */
+@keyframes btn-pulse {
+    0% {
+        transform: translateY(0) scale(1);
+    }
+    50% {
+        transform: translateY(-2px) scale(1.05);
+    }
+    100% {
+        transform: translateY(-2px) scale(1);
+    }
+}
+.border-blue {
+    border: 1px dotted blue;
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
